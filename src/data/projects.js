@@ -31,4 +31,19 @@ export const projects = [
     iconWrap: 'chip-accent',
     tag: 'chip-accent',
   },
+  {
+    id: 'examvault',
+    title: 'EXAMVAULT: SECURE AND TAMPER-PROOF EXAMINATION PAPER MANAGEMENT',
+    period: 'June 2026 - Dec 2026',
+    description:
+      'An exam department platform that builds question papers automatically and uses encryption and blockchain to keep them sealed and tamper-proof until exam day.',
+    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'JavaScript'],
+    icon: LuScanFace,
+    image: '/projects/examvault.png',
+    liveUrl: '#',
+    githubUrl: 'https://github.com/Sujalredekaer27',
+    card: 'tint-accent',
+    iconWrap: 'chip-accent',
+    tag: 'chip-accent',
+  },
 ]
